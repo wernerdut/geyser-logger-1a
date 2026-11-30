@@ -36,3 +36,4 @@
 {"date":"2026-11-26","grid_import_kwh":9.8,"pv_kwh":14.4,"load_kwh":20.3,"battery_min_pct":25,"tank_min_c":38,"tank_max_c":70,"element_on_min":90,"pump_on_min":180,"prepaid_end_kwh":340.04}
 {"date":"2026-11-27","grid_import_kwh":7.5,"pv_kwh":14.4,"load_kwh":16.8,"battery_min_pct":25,"tank_min_c":36,"tank_max_c":68,"element_on_min":120,"pump_on_min":60,"prepaid_end_kwh":332.1}
 {"date":"2026-11-28","grid_import_kwh":8.6,"pv_kwh":22,"load_kwh":29.3,"battery_min_pct":25,"tank_min_c":32,"tank_max_c":67,"element_on_min":154,"pump_on_min":60,"prepaid_end_kwh":323.31}
+{"date":"2026-11-29","grid_import_kwh":11,"pv_kwh":19.9,"load_kwh":24.7,"battery_min_pct":25,"tank_min_c":43,"tank_max_c":68,"element_on_min":60,"pump_on_min":30,"prepaid_end_kwh":311.34}
