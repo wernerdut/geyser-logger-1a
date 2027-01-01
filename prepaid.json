@@ -53,6 +53,13 @@
       "kwh": 603.1,
       "source": "whatsapp",
       "local": "2026-12-02 09:57:58"
+    },
+    {
+      "date": "2027-01-01",
+      "rand": 1000.0,
+      "kwh": 281.0,
+      "source": "whatsapp",
+      "local": "2027-01-01 05:32:00"
     }
   ],
   "readings": [
